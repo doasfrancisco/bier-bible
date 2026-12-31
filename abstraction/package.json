@@ -1,0 +1,17 @@
+{
+  "name": "bier-tactics-abstraction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "runtime": "node runtime/build/build-runtime.mjs",
+    "publish:openabs": "node --env-file=.env scripts/publish.mjs",
+    "check:quotes": "node scripts/check-quotes.mjs"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^6.0.2",
+    "esbuild": "^0.25.5",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}

@@ -1,0 +1,17 @@
+::: 1
+# BIERBIBLE REAL RUNTIME v0.0.3
+
+one immutable runtime for the Bier Bible. Bier Tactics v3 is a small page on top of it.
+it follows fast abstractions v0.0.9.
+
+it contains:
+    the 54 entries (src/entries.js): title, links to other entries, tweet id
+    the tweets (src/tweets.js): exact text and date of each tweet
+    the 7 categories with their color and question
+    the drawings (src/art.jsx): the props. the logo drawing of Nikita (src/nikita.jsx)
+    react and the font EB Garamond
+
+rules:
+    never change this runtime in place. a change makes a new version with build/build-runtime.mjs.
+    each entry is a real tweet, word for word. build/check-quotes.mjs compares each one with X.
+    each title is a phrase copied from its own tweet. build/check-quotes.mjs checks this too.

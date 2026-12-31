@@ -1,0 +1,15 @@
+{
+  "app": "Bier Bible",
+  "global": "__BIER__",
+  "version": "0.0.3",
+  "sourceId": "bierbible",
+  "assets": {},
+  "icons": [],
+  "modules": [
+    "react",
+    "react/jsx-runtime",
+    "react-dom/client",
+    "@/entries",
+    "@/ui"
+  ]
+}

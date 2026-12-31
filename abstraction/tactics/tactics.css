@@ -1,0 +1,75 @@
+body{background:#dfe5ea}
+.site{font-family:"EB Garamond",Garamond,serif;font-size:18px;line-height:1.38;display:grid;grid-template-columns:272px minmax(0,1fr);max-width:1560px;margin:0 auto}
+.site a:focus-visible,.site button:focus-visible,.back-body:focus-visible{outline:2px solid #17151a;outline-offset:2px;border-radius:4px}
+.site main{padding:36px 32px 64px 28px;min-width:0}
+.rail{position:sticky;top:0;height:100vh;overflow-y:auto;scrollbar-width:thin;background:#fff;padding:20px 14px 24px}
+.rail a{text-decoration:none}
+.brand{display:flex;align-items:center;gap:8px;font-size:27px;font-weight:700;letter-spacing:-.015em;line-height:1;padding:0 6px}
+.brand .nikita-mark{width:62px;flex:none}
+.rail h2{font-size:18px;font-weight:700;font-style:italic;padding:0 10px;margin:20px 0 4px}
+.rail li a,.rail-home{display:flex;align-items:center;gap:9px;min-height:40px;padding:0 10px;border-radius:8px;line-height:1.15}
+.rail-home{font-weight:700;margin-top:14px;min-height:44px}
+.rail a:hover{background:#eef2f5}
+.rail a[aria-current]{background:#17151a;color:#fff}
+.rail-recipes a{padding-left:4px!important;min-height:48px!important}
+.rail-recipes img{width:46px;height:46px;object-fit:cover;object-position:50% 40%;background:#dfe5ea;border-radius:7px;flex:none}
+.count{margin-left:auto;color:#62666c;font-variant-numeric:lining-nums tabular-nums}
+.rail a[aria-current] .count{color:#d5d9dd}
+.site h1{font-size:clamp(34px,3.6vw,50px);line-height:1.04;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.all h2{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.015em}
+.lead{font-size:21px;line-height:1.35;margin-top:8px;max-width:620px;text-wrap:pretty}
+.system{margin-bottom:56px}
+.system-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;margin-top:22px;align-items:start}
+.film{position:sticky;top:20px}
+.film video{display:block;width:100%;aspect-ratio:1;background:#000;border-radius:14px}
+.film figcaption{margin-top:9px;font-size:17px;line-height:1.35}
+.asks{background:#fff;border:9px solid #17151a;border-radius:19px;padding:4px 18px}
+.asks li{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:14px;align-items:center;padding:9px 0;min-height:66px}
+.asks li+li{border-top:1.5px solid #dfe3e7}
+.ask p{font-size:20px;line-height:1.2}
+.clip{display:inline-flex;align-items:center;gap:8px;min-height:32px;font-size:17px;color:#474b51;text-align:left}
+.clip:hover,.clip.is-playing{color:#17151a;text-decoration:underline;text-underline-offset:3px}
+.tri{flex:none;border:solid transparent;border-width:6px 0 6px 10px;border-left-color:#d8404a}
+.notyet{display:flex;flex-direction:column;justify-content:center;min-height:50px;padding:5px 12px;border-radius:9px;border:2.5px solid var(--c);text-decoration:none;line-height:1.15}
+.notyet span{font-size:16px;color:#474b51}
+.notyet strong{display:flex;align-items:center;gap:6px;font-style:italic}
+.notyet:hover{background:#f1f4f6}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:26px 22px;margin-top:22px}
+.dealt{display:flex;flex-direction:column}
+.dealt .card{flex:1}
+.num{font-size:30px;font-weight:700;line-height:1;padding:0 6px 8px}
+.card{display:grid;perspective:1600px;cursor:pointer;min-height:600px}
+.face{grid-area:1/1;min-width:0;background:#fff;border:9px solid var(--c);border-radius:19px;padding:12px 16px 8px;display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .5s cubic-bezier(.3,.7,.2,1);box-shadow:0 1px 2px #1f2c3a30,0 12px 22px -14px #1f2c3a66}
+.back{transform:rotateY(180deg);height:0;min-height:100%}
+.is-flipped .front{transform:rotateY(-180deg)}
+.is-flipped .back{transform:rotateY(0)}
+.is-found .face{outline:4px solid #17151a;outline-offset:3px}
+.card-cat{display:flex;align-items:center;gap:6px;font-weight:700;font-style:italic}
+.scene{margin-top:26px;overflow:visible}
+.card h3{font-size:33px;line-height:1.02;font-weight:400;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+.back h3{font-size:25px;font-weight:700;margin-top:0}
+.turn{font:inherit;letter-spacing:inherit;text-align:left;text-wrap:balance}
+.tweet{margin-top:10px}
+.about{margin-top:12px}
+.more{font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.face footer{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:17px}
+.source{font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.face .source{display:inline-flex;align-items:center;min-height:36px}
+.source:hover{text-decoration-thickness:2.5px}
+.back-body{margin-top:8px;flex:0 1 auto;min-height:0;overflow-y:auto;scrollbar-width:thin}
+.back-body h4{font-size:18px;font-weight:700;font-style:italic;margin-top:16px}
+.back-body h4:first-child{margin-top:4px}
+.with{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.card-link{display:block;font-size:18px;line-height:1.15;font-weight:700;text-decoration:none}
+.card-link .scene{display:block;width:100%;margin:0 0 7px}
+.card-link:hover span{text-decoration:underline;text-underline-offset:3px}
+img.picture:not(.photo){aspect-ratio:1.13;object-fit:cover}
+.film-link img{aspect-ratio:1.35;object-fit:cover;object-position:50% 45%}
+.picture{display:block;width:100%;height:auto;border-radius:8px;margin-top:14px}
+.film-link{position:relative}
+.picture img{display:block;width:100%;border-radius:8px}
+.film-link .tri{position:absolute;left:50%;top:50%;transform:translate(-38%,-50%);border-width:24px 0 24px 40px;border-left-color:#fff}
+.legal{margin-top:56px;max-width:680px;font-size:17px;color:#474d54}
+@media (max-width:1180px){.system-grid{grid-template-columns:1fr}.film{position:static;max-width:460px}}
+@media (max-width:900px){.site{grid-template-columns:1fr}.rail{position:static;height:auto;padding:14px 16px 18px}.brand{padding:0}.rail h2{padding:0;margin-top:16px}.rail-home{padding:0 12px;background:#eef2f5}.rail-recipes{display:grid;grid-template-columns:1fr 1fr;gap:4px}.rail-tactics{display:flex;flex-wrap:wrap;gap:6px}.rail-tactics a{background:#eef2f5;min-height:44px!important}.rail-tactics .count{margin-left:2px}.site main{padding:26px 16px 48px;scroll-margin-top:0}.film{max-width:none}}
+@media (max-width:480px){.asks{padding:2px 12px}.asks li{grid-template-columns:minmax(0,1fr) 116px;gap:10px}.notyet{padding:5px 9px}.ask p{font-size:19px}.cards{grid-template-columns:1fr}}

@@ -1,0 +1,21 @@
+::: 1
+# BIER TACTICS V3
+
+54 tweets by Nikita Bier as cards, as a small website. page mode of fast abstractions v0.0.9, on bierbible-real-runtime v0.0.3.
+
+left: the site menu. app building system, 4 recipes, 7 kinds of tactics.
+right: the page.
+
+app building system: the video of Nikita and 7 questions. 4 questions play the part of the video that answers them. the first "not yet" opens the cards for it.
+recipe: 5 cards in order, with a number above each card.
+card front: drawing, title, the tweet word for word, the source link with the date.
+card back: the full tweet when it is long, the picture when the tweet has one, the post he answered when the tweet makes no sense without it (src/context.js), 2 cards to use it with.
+click a card to turn it.
+
+changes from v2, asked by the user:
+    each title is a phrase from the tweet
+    no "try this" steps
+    no "replying to"
+    no "turn over"
+
+drawings: tactics/img. the Nikitas are from his own collection, Nikita's Shitposting Club. the two pigs came from the user. src/looks.js says which one goes on which card.
